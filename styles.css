@@ -1,11 +1,11 @@
 body {
-	background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(84, 0, 0, 1) 49%, rgba(0, 0, 0, 1) 100%);
+	background: #111111;
 	font: 1em sans-serif;
 	color: #ffffff;
 }
 
 .site-header {
-	background-color: #b20000;
+	background-color: #a72144;
 	color: #ffffff;
 	font-size: 1.6em;
 	padding: 10px;
@@ -36,7 +36,7 @@ img {
 .card {
   border: 2px solid #d52a2a;
   border-radius: 3px;
-
+	background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(84, 0, 0, 1) 49%, rgba(0, 0, 0, 1) 100%);
   display: grid;
   grid-template-rows: max-content 200px 1fr;
 }
@@ -58,7 +58,7 @@ img {
 }
 
 .card footer {
-  background-color: #333333;
+  background-color: #111111;
   color: white;
   padding: 0.5rem;
 }
@@ -67,6 +67,8 @@ img {
 	background-color: #333333;
 	color: #ffffff;
 	padding: 5px;
-	border: 1px solid #e6005c;
-	font-size: 0.8em;
+	padding-right: 10px;
+	border: 2px solid #a72144;
+	border-radius: 3px;
+	font-size: 1em;
 }
