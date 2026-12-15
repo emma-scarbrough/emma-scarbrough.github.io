@@ -27,7 +27,6 @@ img {
 .cards {
   max-width: 80%;
   margin: 1em auto;
-
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
   grid-gap: 20px;
@@ -38,7 +37,7 @@ img {
   border-radius: 3px;
 	background: linear-gradient(0deg,rgba(0, 0, 0, 1) 0%, rgba(84, 0, 0, 1) 49%, rgba(0, 0, 0, 1) 100%);
   display: grid;
-  grid-template-rows: max-content 200px 1fr;
+  grid-template-rows: max-content 250px 1fr;
 }
 
 .card img {
@@ -55,12 +54,15 @@ img {
 
 .card .content {
   padding: 0.5rem;
+  line-height: 1.5em;
 }
 
 .card footer {
   background-color: #111111;
   color: white;
   padding: 0.5rem;
+  position: relative;
+  bottom: 0;
 }
 
 .main-button {
